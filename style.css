@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+html{color-scheme:light dark}
+body{margin:0;background:#faf9f6;color:#1e292c;font:17px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif}
+header,main,footer{max-width:46rem;margin:auto;padding:1rem 1.4rem}
+header{margin-top:1rem;border-bottom:1px solid #bac6c7}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header a{font-weight:650}
+header [hreflang]{font-size:.93rem;font-weight:500}
+h1{font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.35;letter-spacing:-.035em;margin:1rem 0}
+h2{font-size:1.2rem;line-height:1.5;margin:2.2rem 0 .4rem}
+p{margin:0 0 .9rem}
+a{color:#075b73;text-underline-offset:.2em;overflow-wrap:anywhere}
+footer{border-top:1px solid #bac6c7;margin-top:2rem;font-size:.93rem}
+small{color:#41585c}
+@media(prefers-color-scheme:dark){body{background:#182024;color:#eef2f1}
+small{color:#c9d4d6}
+a{color:#83d8ec}
+}
